@@ -1,0 +1,18 @@
+{
+  "kradfile.json.zip": {
+    "name": "kradfile.json.zip",
+    "repo": "scriptin/jmdict-simplified",
+    "asset": "kradfile-*.json.zip",
+    "kind": "github-release-asset",
+    "version": "3.6.2+20261116213322",
+    "sha256": "03d173ae281981b97fb980001c2b1175dee3db32cb6fb8b933ee64a9e3bbd10a"
+  },
+  "radkfile.json.zip": {
+    "name": "radkfile.json.zip",
+    "repo": "scriptin/jmdict-simplified",
+    "asset": "radkfile-*.json.zip",
+    "kind": "github-release-asset",
+    "version": "3.6.2+20261116213322",
+    "sha256": "e5db52e6076dccbc8c174f0f298b345b86463affadb007227b1900d826254b38"
+  }
+}
