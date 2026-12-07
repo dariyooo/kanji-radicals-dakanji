@@ -4,15 +4,15 @@
     "repo": "scriptin/jmdict-simplified",
     "asset": "kradfile-*.json.zip",
     "kind": "github-release-asset",
-    "version": "3.6.2+20261123231529",
-    "sha256": "4f356697e852aec462ee617d8b416e617c89744c5ee7b04a5d346cd24005c2c7"
+    "version": "3.6.2+20261201004531",
+    "sha256": "2bcad1ba6095c593fb61cd0a0b3f883104dbea6f9919a87a9082046fa08b48a7"
   },
   "radkfile.json.zip": {
     "name": "radkfile.json.zip",
     "repo": "scriptin/jmdict-simplified",
     "asset": "radkfile-*.json.zip",
     "kind": "github-release-asset",
-    "version": "3.6.2+20261123231529",
-    "sha256": "2e6deba389eab5db7d3af2667fbb8e59aaf2657722cb184b434006498987adc6"
+    "version": "3.6.2+20261201004531",
+    "sha256": "52954896310977c98fdaf397af95efd5a61d5a306fa6628d4528c928d96de4bf"
   }
 }
